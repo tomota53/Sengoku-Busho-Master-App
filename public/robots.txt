@@ -3,7 +3,7 @@ User-agent: *
 Allow: /
 
 # Sitemap
-Sitemap: https://sengoku-busho-master.vercel.app/sitemap.xml
+Sitemap: https://sengoku-busho-master-app.vercel.app/sitemap.xml
 
 # クロール頻度の推奨
 Crawl-delay: 1

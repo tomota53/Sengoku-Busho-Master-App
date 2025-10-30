@@ -19,7 +19,7 @@ const AppLinks = ({ currentApp = 'countries' }) => {
     {
       id: 'busho',
       name: '戦国武将マスター',
-      url: 'https://sengoku-busho-master.vercel.app/',
+      url: 'https://sengoku-busho-master-app.vercel.app/',
       emoji: '⚔️',
       description: '戦国武将と歴史を学習'
     }
