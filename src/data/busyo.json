@@ -1,0 +1,1402 @@
+[
+  {
+    "id": 1,
+    "name": "織田信長",
+    "nameKana": "おだのぶなが",
+    "period": "戦国時代",
+    "birth": "1534年",
+    "death": "1582年",
+    "domain": "尾張（愛知県）",
+    "emoji": "⚔️",
+    "position": "天下人",
+    "clan": "織田氏",
+    "motto": "天下布武",
+    "famous": [
+      "桶狭間の戦い（1560年）",
+      "長篠の戦い（1575年）",
+      "安土城建築",
+      "楽市楽座政策"
+    ],
+    "achievements": [
+      "室町幕府の滅亡",
+      "天下統一への道筋",
+      "鉄砲の戦術的活用",
+      "経済改革"
+    ],
+    "personality": "革新的で合理主義。短気だが天才的な軍略家。",
+    "deathCause": "本能寺の変で明智光秀に襲撃される",
+    "mnemonic": "🔥 信長は「信」じて長く戦う。革新的な戦術で天下統一を目指した。本能寺の変で最期。",
+    "examTips": "桶狭間の戦い、長篠の戦い、楽市楽座、本能寺の変は必須。室町幕府を滅ぼしたことも重要。",
+    "examFrequency": "high",
+    "era": "安土桃山時代"
+  },
+  {
+    "id": 2,
+    "name": "豊臣秀吉",
+    "nameKana": "とよとみひでよし",
+    "period": "戦国時代～安土桃山時代",
+    "birth": "1537年",
+    "death": "1598年",
+    "domain": "大坂（大阪府）",
+    "emoji": "🏯",
+    "position": "天下人・関白",
+    "clan": "豊臣氏",
+    "motto": "天下統一",
+    "famous": [
+      "中国大返し",
+      "山崎の戦い（1582年）",
+      "小田原征伐（1590年）",
+      "朝鮮出兵（文禄・慶長の役）"
+    ],
+    "achievements": [
+      "天下統一の達成",
+      "太閤検地",
+      "刀狩令",
+      "大坂城建築"
+    ],
+    "personality": "庶民出身。人たらしで調略に長ける。野心家。",
+    "deathCause": "病死（朝鮮出兵中）",
+    "mnemonic": "🌾 秀吉は農民から天下人へ。太閤検地と刀狩で身分制度を固めた。",
+    "examTips": "太閤検地、刀狩令、朝鮮出兵は頻出。農民出身で天下統一を達成したことが特徴。",
+    "examFrequency": "high",
+    "era": "安土桃山時代"
+  },
+  {
+    "id": 3,
+    "name": "徳川家康",
+    "nameKana": "とくがわいえやす",
+    "period": "戦国時代～江戸時代",
+    "birth": "1543年",
+    "death": "1616年",
+    "domain": "江戸（東京都）",
+    "emoji": "🦅",
+    "position": "征夷大将軍",
+    "clan": "徳川氏",
+    "motto": "鳴かぬなら鳴くまで待とう時鳥",
+    "famous": [
+      "関ヶ原の戦い（1600年）",
+      "大坂の陣（1614-1615年）",
+      "江戸幕府開府（1603年）",
+      "武家諸法度"
+    ],
+    "achievements": [
+      "江戸幕府の樹立",
+      "約260年の平和",
+      "参勤交代制度",
+      "幕藩体制の確立"
+    ],
+    "personality": "忍耐強く慎重。長期的な視点で戦略を立てる。",
+    "deathCause": "老衰",
+    "mnemonic": "🏯 家康は「家」を守り「康」らかに。関ヶ原で勝利し江戸幕府を開く。",
+    "examTips": "関ヶ原の戦い、江戸幕府開府、武家諸法度、参勤交代は必須。約260年続く江戸時代の基礎を作った。",
+    "examFrequency": "high",
+    "era": "江戸時代初期"
+  },
+  {
+    "id": 4,
+    "name": "明智光秀",
+    "nameKana": "あけちみつひで",
+    "period": "戦国時代",
+    "birth": "1528年頃",
+    "death": "1582年",
+    "domain": "近江（滋賀県）",
+    "emoji": "🗡️",
+    "position": "織田家臣",
+    "clan": "明智氏",
+    "motto": "時は今",
+    "famous": [
+      "本能寺の変（1582年）",
+      "山崎の戦いで敗北",
+      "三日天下"
+    ],
+    "achievements": [
+      "織田信長を討つ",
+      "短期間の天下人"
+    ],
+    "personality": "知的で慎重。教養人だが野心も持つ。",
+    "deathCause": "山崎の戦い後、農民に討たれる",
+    "mnemonic": "⚡ 光秀は本能寺で信長を討つ。しかし三日天下で終わる。",
+    "examTips": "本能寺の変は最重要。三日天下という言葉も覚えよう。",
+    "examFrequency": "high",
+    "era": "安土桃山時代"
+  },
+  {
+    "id": 5,
+    "name": "前田利家",
+    "nameKana": "まえだとしいえ",
+    "period": "戦国時代～安土桃山時代",
+    "birth": "1539年",
+    "death": "1599年",
+    "domain": "加賀（石川県）",
+    "emoji": "🐒",
+    "position": "織田家臣→大名",
+    "clan": "前田氏",
+    "motto": "槍の又左",
+    "famous": [
+      "信長の側近として活躍",
+      "賤ヶ岳の戦い",
+      "加賀百万石の礎"
+    ],
+    "achievements": [
+      "加賀藩の基礎確立",
+      "豊臣政権の重鎮"
+    ],
+    "personality": "豪快で義理堅い。秀吉とは幼馴染。",
+    "deathCause": "病死",
+    "mnemonic": "🦁 利家は槍の名手。加賀百万石の礎を築いた。",
+    "examTips": "加賀百万石、前田家の祖として覚えよう。",
+    "examFrequency": "medium",
+    "era": "安土桃山時代"
+  },
+  {
+    "id": 6,
+    "name": "柴田勝家",
+    "nameKana": "しばたかついえ",
+    "period": "戦国時代",
+    "birth": "1522年頃",
+    "death": "1583年",
+    "domain": "越前（福井県）",
+    "emoji": "👹",
+    "position": "織田家臣",
+    "clan": "柴田氏",
+    "motto": "鬼柴田",
+    "famous": [
+      "賤ヶ岳の戦い（1583年）",
+      "秀吉と対立"
+    ],
+    "achievements": [
+      "織田家の宿老",
+      "北陸方面軍司令官"
+    ],
+    "personality": "武勇に優れる猛将。お市の方と結婚。",
+    "deathCause": "賤ヶ岳の戦いで敗北後、自害",
+    "mnemonic": "👹 鬼柴田。秀吉に敗れ自害。",
+    "examTips": "賤ヶ岳の戦いで秀吉に敗れたことを覚えよう。",
+    "examFrequency": "medium",
+    "era": "安土桃山時代"
+  },
+  {
+    "id": 7,
+    "name": "丹羽長秀",
+    "nameKana": "にわながひで",
+    "period": "戦国時代",
+    "birth": "1535年",
+    "death": "1585年",
+    "domain": "若狭（福井県）",
+    "emoji": "⚡",
+    "position": "織田家臣",
+    "clan": "丹羽氏",
+    "motto": "米五郎左",
+    "famous": [
+      "安土城築城に貢献",
+      "織田家の宿老"
+    ],
+    "achievements": [
+      "内政・軍事両面で活躍",
+      "秀吉政権にも仕える"
+    ],
+    "personality": "堅実で有能な実務家。",
+    "deathCause": "病死",
+    "mnemonic": "⚡ 長秀は織田家の重臣。実務に優れた。",
+    "examTips": "織田四天王の一人として覚えよう。",
+    "examFrequency": "low",
+    "era": "安土桃山時代"
+  },
+  {
+    "id": 8,
+    "name": "石田三成",
+    "nameKana": "いしだみつなり",
+    "period": "安土桃山時代",
+    "birth": "1560年",
+    "death": "1600年",
+    "domain": "近江（滋賀県）",
+    "emoji": "📜",
+    "position": "豊臣家臣",
+    "clan": "石田氏",
+    "motto": "大一大万大吉",
+    "famous": [
+      "関ヶ原の戦い（1600年）",
+      "西軍の総大将",
+      "豊臣政権の官僚"
+    ],
+    "achievements": [
+      "検地・税制改革",
+      "豊臣政権の中枢"
+    ],
+    "personality": "有能な官僚。理想主義者だが融通が利かない面も。",
+    "deathCause": "関ヶ原の戦い敗北後、処刑",
+    "mnemonic": "📜 三成は関ヶ原で家康と戦い敗北。",
+    "examTips": "関ヶ原の戦いの西軍総大将として必須。",
+    "examFrequency": "high",
+    "era": "安土桃山時代"
+  },
+  {
+    "id": 9,
+    "name": "加藤清正",
+    "nameKana": "かとうきよまさ",
+    "period": "安土桃山時代～江戸時代",
+    "birth": "1562年",
+    "death": "1611年",
+    "domain": "肥後（熊本県）",
+    "emoji": "🏹",
+    "position": "豊臣家臣→大名",
+    "clan": "加藤氏",
+    "motto": "虎退治",
+    "famous": [
+      "朝鮮出兵で活躍",
+      "熊本城築城",
+      "賤ヶ岳七本槍"
+    ],
+    "achievements": [
+      "肥後の大名",
+      "築城の名手"
+    ],
+    "personality": "勇猛果敢。秀吉子飼いの武将。",
+    "deathCause": "病死",
+    "mnemonic": "🐯 清正は虎退治で有名。熊本城を築く。",
+    "examTips": "熊本城築城、賤ヶ岳七本槍の一人。",
+    "examFrequency": "medium",
+    "era": "江戸時代初期"
+  },
+  {
+    "id": 10,
+    "name": "福島正則",
+    "nameKana": "ふくしままさのり",
+    "period": "安土桃山時代～江戸時代",
+    "birth": "1561年",
+    "death": "1624年",
+    "domain": "安芸（広島県）",
+    "emoji": "🐯",
+    "position": "豊臣家臣→大名",
+    "clan": "福島氏",
+    "motto": "賤ヶ岳の鬼",
+    "famous": [
+      "賤ヶ岳七本槍の筆頭",
+      "関ヶ原で東軍"
+    ],
+    "achievements": [
+      "広島藩主",
+      "豊臣秀吉の従兄弟"
+    ],
+    "personality": "猪武者だが義理堅い。",
+    "deathCause": "改易後、病死",
+    "mnemonic": "🐯 正則は賤ヶ岳で活躍。関ヶ原では東軍。",
+    "examTips": "賤ヶ岳七本槍、関ヶ原では東軍についた。",
+    "examFrequency": "medium",
+    "era": "江戸時代初期"
+  },
+  {
+    "id": 11,
+    "name": "本多忠勝",
+    "nameKana": "ほんだただかつ",
+    "period": "戦国時代～江戸時代",
+    "birth": "1548年",
+    "death": "1610年",
+    "domain": "伊勢（三重県）",
+    "emoji": "🎯",
+    "position": "徳川家臣",
+    "clan": "本多氏",
+    "motto": "蜻蛉切",
+    "famous": [
+      "徳川四天王",
+      "57戦無傷",
+      "関ヶ原の戦い"
+    ],
+    "achievements": [
+      "家康の右腕",
+      "戦国最強の武将の一人"
+    ],
+    "personality": "無口だが勇猛。生涯無傷の伝説。",
+    "deathCause": "病死",
+    "mnemonic": "🎯 忠勝は生涯無傷。徳川四天王の筆頭。",
+    "examTips": "徳川四天王として覚えよう。",
+    "examFrequency": "medium",
+    "era": "江戸時代初期"
+  },
+  {
+    "id": 12,
+    "name": "榊原康政",
+    "nameKana": "さかきばらやすまさ",
+    "period": "戦国時代～江戸時代",
+    "birth": "1548年",
+    "death": "1606年",
+    "domain": "上野（群馬県）",
+    "emoji": "💫",
+    "position": "徳川家臣",
+    "clan": "榊原氏",
+    "motto": "小平太",
+    "famous": [
+      "徳川四天王",
+      "関ヶ原の戦い"
+    ],
+    "achievements": [
+      "家康の側近",
+      "館林藩主"
+    ],
+    "personality": "文武両道。忠誠心が厚い。",
+    "deathCause": "病死",
+    "mnemonic": "💫 康政は徳川四天王。文武に優れる。",
+    "examTips": "徳川四天王の一人。",
+    "examFrequency": "low",
+    "era": "江戸時代初期"
+  },
+  {
+    "id": 13,
+    "name": "井伊直政",
+    "nameKana": "いいなおまさ",
+    "period": "戦国時代～江戸時代",
+    "birth": "1561年",
+    "death": "1602年",
+    "domain": "近江（滋賀県）",
+    "emoji": "⭐",
+    "position": "徳川家臣",
+    "clan": "井伊氏",
+    "motto": "井伊の赤鬼",
+    "famous": [
+      "徳川四天王",
+      "関ヶ原の戦い",
+      "赤備え"
+    ],
+    "achievements": [
+      "彦根藩の基礎",
+      "外交でも活躍"
+    ],
+    "personality": "美男子で武勇に優れる。家康の寵愛を受ける。",
+    "deathCause": "関ヶ原の戦いの傷が元で死去",
+    "mnemonic": "⭐ 直政は赤備えの名将。井伊の赤鬼。",
+    "examTips": "徳川四天王、彦根藩の祖。",
+    "examFrequency": "medium",
+    "era": "江戸時代初期"
+  },
+  {
+    "id": 14,
+    "name": "酒井忠次",
+    "nameKana": "さかいただつぐ",
+    "period": "戦国時代",
+    "birth": "1527年",
+    "death": "1596年",
+    "domain": "三河（愛知県）",
+    "emoji": "🛡️",
+    "position": "徳川家臣",
+    "clan": "酒井氏",
+    "motto": "徳川四天王筆頭",
+    "famous": [
+      "徳川四天王",
+      "三河一向一揆鎮圧"
+    ],
+    "achievements": [
+      "家康の最古参",
+      "三河統一に貢献"
+    ],
+    "personality": "温厚で忠実。家康の叔父的存在。",
+    "deathCause": "病死",
+    "mnemonic": "🛡️ 忠次は徳川四天王の最年長。",
+    "examTips": "徳川四天王の筆頭格。",
+    "examFrequency": "low",
+    "era": "安土桃山時代"
+  },
+  {
+    "id": 15,
+    "name": "武田信玄",
+    "nameKana": "たけだしんげん",
+    "period": "戦国時代",
+    "birth": "1521年",
+    "death": "1573年",
+    "domain": "甲斐（山梨県）",
+    "emoji": "🐉",
+    "position": "甲斐の大名",
+    "clan": "武田氏",
+    "motto": "風林火山",
+    "famous": [
+      "川中島の戦い",
+      "騎馬軍団",
+      "信濃侵攻"
+    ],
+    "achievements": [
+      "甲斐・信濃の支配",
+      "最強の戦国大名の一人"
+    ],
+    "personality": "優れた戦略家。「甲斐の虎」と呼ばれる。",
+    "deathCause": "病死",
+    "mnemonic": "🐉 信玄は風林火山。上杉謙信とライバル。",
+    "examTips": "川中島の戦い、風林火山は必須。上杉謙信との関係も重要。",
+    "examFrequency": "high",
+    "era": "戦国時代"
+  },
+  {
+    "id": 16,
+    "name": "武田勝頼",
+    "nameKana": "たけだかつより",
+    "period": "戦国時代",
+    "birth": "1546年",
+    "death": "1582年",
+    "domain": "甲斐（山梨県）",
+    "emoji": "🌸",
+    "position": "甲斐の大名",
+    "clan": "武田氏",
+    "motto": "武田家当主",
+    "famous": [
+      "長篠の戦いで大敗",
+      "武田家滅亡"
+    ],
+    "achievements": [
+      "一時は領土を拡大",
+      "織田・徳川連合軍に敗北"
+    ],
+    "personality": "父に劣らぬ武将だが、長篠で敗北。",
+    "deathCause": "織田軍に追い詰められ自害",
+    "mnemonic": "🌸 勝頼は長篠で敗北。武田家滅亡。",
+    "examTips": "長篠の戦いでの敗北、武田家滅亡。",
+    "examFrequency": "medium",
+    "era": "安土桃山時代"
+  },
+  {
+    "id": 17,
+    "name": "上杉謙信",
+    "nameKana": "うえすぎけんしん",
+    "period": "戦国時代",
+    "birth": "1530年",
+    "death": "1578年",
+    "domain": "越後（新潟県）",
+    "emoji": "🦁",
+    "position": "越後の大名",
+    "clan": "上杉氏",
+    "motto": "毘沙門天",
+    "famous": [
+      "川中島の戦い",
+      "義を重んじる",
+      "軍神"
+    ],
+    "achievements": [
+      "越後の支配",
+      "関東管領"
+    ],
+    "personality": "義を重んじる。「越後の龍」。独身を貫く。",
+    "deathCause": "病死（厠で倒れる）",
+    "mnemonic": "🦁 謙信は義の武将。武田信玄とライバル。",
+    "examTips": "川中島の戦い、毘沙門天の化身と称される。武田信玄との関係。",
+    "examFrequency": "high",
+    "era": "戦国時代"
+  },
+  {
+    "id": 18,
+    "name": "上杉景勝",
+    "nameKana": "うえすぎかげかつ",
+    "period": "戦国時代～江戸時代",
+    "birth": "1556年",
+    "death": "1623年",
+    "domain": "越後（新潟県）",
+    "emoji": "🎭",
+    "position": "越後の大名",
+    "clan": "上杉氏",
+    "motto": "謙信の養子",
+    "famous": [
+      "関ヶ原の戦い（西軍）",
+      "直江兼続を重用"
+    ],
+    "achievements": [
+      "上杉家を継承",
+      "米沢藩主"
+    ],
+    "personality": "寡黙で実直。直江兼続を信頼。",
+    "deathCause": "病死",
+    "mnemonic": "🎭 景勝は謙信の跡継ぎ。直江兼続が補佐。",
+    "examTips": "上杉謙信の養子、直江兼続との関係。",
+    "examFrequency": "medium",
+    "era": "江戸時代初期"
+  },
+  {
+    "id": 19,
+    "name": "直江兼続",
+    "nameKana": "なおえかねつぐ",
+    "period": "戦国時代～江戸時代",
+    "birth": "1560年",
+    "death": "1619年",
+    "domain": "越後（新潟県）",
+    "emoji": "⚡",
+    "position": "上杉家臣",
+    "clan": "直江氏",
+    "motto": "愛の兜",
+    "famous": [
+      "上杉景勝の補佐",
+      "関ヶ原の戦い",
+      "「愛」の前立て"
+    ],
+    "achievements": [
+      "内政改革",
+      "上杉家の支柱"
+    ],
+    "personality": "文武両道の名補佐役。「愛」を重視。",
+    "deathCause": "病死",
+    "mnemonic": "⚡ 兼続は「愛」の兜。景勝を支える名参謀。",
+    "examTips": "「愛」の前立て、上杉景勝の家臣。",
+    "examFrequency": "medium",
+    "era": "江戸時代初期"
+  },
+  {
+    "id": 20,
+    "name": "北条早雲",
+    "nameKana": "ほうじょうそううん",
+    "period": "戦国時代",
+    "birth": "1432年",
+    "death": "1519年",
+    "domain": "小田原（神奈川県）",
+    "emoji": "🏰",
+    "position": "戦国大名",
+    "clan": "北条氏",
+    "motto": "下剋上の先駆け",
+    "famous": [
+      "小田原城を奪取",
+      "関東の覇者"
+    ],
+    "achievements": [
+      "後北条氏の祖",
+      "下剋上の典型"
+    ],
+    "personality": "戦国時代を象徴する下剋上の武将。",
+    "deathCause": "老衰",
+    "mnemonic": "🏰 早雲は下剋上で小田原城主に。後北条氏の祖。",
+    "examTips": "下剋上の典型例、後北条氏の祖。",
+    "examFrequency": "medium",
+    "era": "戦国時代"
+  },
+  {
+    "id": 21,
+    "name": "北条氏康",
+    "nameKana": "ほうじょううじやす",
+    "period": "戦国時代",
+    "birth": "1515年",
+    "death": "1571年",
+    "domain": "小田原（神奈川県）",
+    "emoji": "🌊",
+    "position": "戦国大名",
+    "clan": "北条氏",
+    "motto": "相模の獅子",
+    "famous": [
+      "河越夜戦",
+      "関東制覇"
+    ],
+    "achievements": [
+      "北条氏最盛期",
+      "内政改革"
+    ],
+    "personality": "優れた統治者。「相模の獅子」。",
+    "deathCause": "病死",
+    "mnemonic": "🌊 氏康は北条氏の全盛期を築く。関東の雄。",
+    "examTips": "後北条氏の最盛期を築いた。",
+    "examFrequency": "medium",
+    "era": "戦国時代"
+  },
+  {
+    "id": 22,
+    "name": "伊達政宗",
+    "nameKana": "だてまさむね",
+    "period": "戦国時代～江戸時代",
+    "birth": "1567年",
+    "death": "1636年",
+    "domain": "陸奥（宮城県）",
+    "emoji": "🌙",
+    "position": "奥州の大名",
+    "clan": "伊達氏",
+    "motto": "独眼竜",
+    "famous": [
+      "奥州制覇",
+      "遣欧使節",
+      "仙台藩祖"
+    ],
+    "achievements": [
+      "仙台藩62万石",
+      "文化人としても活躍"
+    ],
+    "personality": "隻眼の伊達者。野心家で文化人。",
+    "deathCause": "病死",
+    "mnemonic": "🌙 政宗は独眼竜。もう少し早く生まれていれば天下を狙えた。",
+    "examTips": "独眼竜、仙台藩の祖、遣欧使節を派遣。",
+    "examFrequency": "high",
+    "era": "江戸時代初期"
+  },
+  {
+    "id": 23,
+    "name": "毛利元就",
+    "nameKana": "もうりもとなり",
+    "period": "戦国時代",
+    "birth": "1497年",
+    "death": "1571年",
+    "domain": "安芸（広島県）",
+    "emoji": "🎯",
+    "position": "中国地方の覇者",
+    "clan": "毛利氏",
+    "motto": "三本の矢",
+    "famous": [
+      "厳島の戦い",
+      "中国地方統一",
+      "三本の矢の教え"
+    ],
+    "achievements": [
+      "中国地方の覇権確立",
+      "謀略の天才",
+      "毛利両川体制"
+    ],
+    "personality": "知略に優れる。「謀神」と称される。",
+    "deathCause": "病死",
+    "mnemonic": "🎯 元就は三本の矢。中国地方を統一。",
+    "examTips": "三本の矢の教え、厳島の戦いは重要。",
+    "examFrequency": "high",
+    "era": "戦国時代"
+  },
+  {
+    "id": 24,
+    "name": "島津義弘",
+    "nameKana": "しまづよしひろ",
+    "period": "戦国時代～江戸時代",
+    "birth": "1535年",
+    "death": "1619年",
+    "domain": "薩摩（鹿児島県）",
+    "emoji": "⚔️",
+    "position": "薩摩の大名",
+    "clan": "島津氏",
+    "motto": "鬼島津",
+    "famous": [
+      "朝鮮出兵で活躍",
+      "関ヶ原の戦い",
+      "敵中突破"
+    ],
+    "achievements": [
+      "九州統一に貢献",
+      "戦国最強の軍団"
+    ],
+    "personality": "勇猛果敢。「鬼島津」と恐れられる。",
+    "deathCause": "老衰",
+    "mnemonic": "⚔️ 義弘は鬼島津。関ヶ原で敵中突破。",
+    "examTips": "関ヶ原の戦いで敵中突破、島津の退き口。",
+    "examFrequency": "medium",
+    "era": "江戸時代初期"
+  },
+  {
+    "id": 25,
+    "name": "真田信繁",
+    "nameKana": "さなだのぶしげ",
+    "period": "戦国時代～江戸時代",
+    "birth": "1567年",
+    "death": "1615年",
+    "domain": "信濃（長野県）",
+    "emoji": "🦌",
+    "position": "真田家次男",
+    "clan": "真田氏",
+    "motto": "日本一の兵",
+    "famous": [
+      "大坂の陣",
+      "真田丸",
+      "徳川軍を苦しめる"
+    ],
+    "achievements": [
+      "大坂冬の陣で真田丸構築",
+      "夏の陣で家康本陣突撃"
+    ],
+    "personality": "勇猛で知略に優れる。「真田幸村」として有名。",
+    "deathCause": "大坂夏の陣で戦死",
+    "mnemonic": "🦌 幸村（信繁）は日本一の兵。大坂の陣で活躍。",
+    "examTips": "真田幸村の名で知られる。大坂の陣、真田丸。",
+    "examFrequency": "high",
+    "era": "江戸時代初期"
+  },
+  {
+    "id": 26,
+    "name": "黒田官兵衛",
+    "nameKana": "くろだかんべえ",
+    "period": "戦国時代～江戸時代",
+    "birth": "1546年",
+    "death": "1604年",
+    "domain": "豊前（福岡県）",
+    "emoji": "🧠",
+    "position": "豊臣家臣",
+    "clan": "黒田氏",
+    "motto": "軍師",
+    "famous": [
+      "秀吉の軍師",
+      "中国大返しを進言",
+      "関ヶ原の戦い"
+    ],
+    "achievements": [
+      "秀吉の天下統一を支える",
+      "福岡藩の基礎"
+    ],
+    "personality": "天才的な軍師。戦略家として名高い。",
+    "deathCause": "病死",
+    "mnemonic": "🧠 官兵衛は秀吉の軍師。知略で天下統一を支える。",
+    "examTips": "秀吉の軍師、黒田孝高とも呼ばれる。",
+    "examFrequency": "medium",
+    "era": "江戸時代初期"
+  },
+  {
+    "id": 27,
+    "name": "浅井長政",
+    "nameKana": "あざいながまさ",
+    "period": "戦国時代",
+    "birth": "1545年",
+    "death": "1573年",
+    "domain": "近江（滋賀県）",
+    "emoji": "💔",
+    "position": "北近江の大名",
+    "clan": "浅井氏",
+    "motto": "お市の方の夫",
+    "famous": [
+      "姉川の戦い",
+      "信長と対立",
+      "小谷城の戦い"
+    ],
+    "achievements": [
+      "一時は信長と同盟",
+      "朝倉氏と連携"
+    ],
+    "personality": "義理堅い。お市の方と結婚。",
+    "deathCause": "小谷城落城で自害",
+    "mnemonic": "💔 長政は信長の妹お市と結婚。後に対立し滅亡。",
+    "examTips": "姉川の戦い、お市の方との関係。",
+    "examFrequency": "medium",
+    "era": "戦国時代"
+  },
+  {
+    "id": 28,
+    "name": "今川義元",
+    "nameKana": "いまがわよしもと",
+    "period": "戦国時代",
+    "birth": "1519年",
+    "death": "1560年",
+    "domain": "駿河（静岡県）",
+    "emoji": "🌸",
+    "position": "東海の覇者",
+    "clan": "今川氏",
+    "motto": "海道一の弓取り",
+    "famous": [
+      "桶狭間の戦いで敗死",
+      "今川仮名目録",
+      "最盛期の今川氏"
+    ],
+    "achievements": [
+      "駿河・遠江・三河支配",
+      "優れた統治者"
+    ],
+    "personality": "文化人で優れた統治者。桶狭間で油断。",
+    "deathCause": "桶狭間の戦いで信長に討たれる",
+    "mnemonic": "🌸 義元は桶狭間で信長に敗れる。油断大敵。",
+    "examTips": "桶狭間の戦いでの敗死は必須。海道一の弓取り。",
+    "examFrequency": "high",
+    "era": "戦国時代"
+  },
+  {
+    "id": 29,
+    "name": "長宗我部元親",
+    "nameKana": "ちょうそかべもとちか",
+    "period": "戦国時代",
+    "birth": "1539年",
+    "death": "1599年",
+    "domain": "土佐（高知県）",
+    "emoji": "🏔️",
+    "position": "四国の覇者",
+    "clan": "長宗我部氏",
+    "motto": "四国統一",
+    "famous": [
+      "四国統一",
+      "秀吉の四国征伐",
+      "関ヶ原の戦い"
+    ],
+    "achievements": [
+      "土佐から四国全土を支配",
+      "優れた内政"
+    ],
+    "personality": "優れた武将。「鬼若子」と呼ばれた。",
+    "deathCause": "病死",
+    "mnemonic": "🏔️ 元親は四国を統一。秀吉に服従。",
+    "examTips": "四国統一、秀吉の四国征伐。",
+    "examFrequency": "medium",
+    "era": "安土桃山時代"
+  },
+  {
+    "id": 30,
+    "name": "大友宗麟",
+    "nameKana": "おおともそうりん",
+    "period": "戦国時代",
+    "birth": "1530年",
+    "death": "1587年",
+    "domain": "豊後（大分県）",
+    "emoji": "✝️",
+    "position": "九州の大名",
+    "clan": "大友氏",
+    "motto": "キリシタン大名",
+    "famous": [
+      "キリスト教保護",
+      "天正遣欧使節",
+      "島津氏と対立"
+    ],
+    "achievements": [
+      "北九州の覇者",
+      "南蛮文化の導入"
+    ],
+    "personality": "文化人でキリシタン大名。",
+    "deathCause": "病死",
+    "mnemonic": "✝️ 宗麟はキリシタン大名。南蛮文化を保護。",
+    "examTips": "キリシタン大名、天正遣欧使節の派遣。",
+    "examFrequency": "medium",
+    "era": "戦国時代"
+  },
+  {
+    "id": 31,
+    "name": "最上義光",
+    "nameKana": "もがみよしあき",
+    "period": "戦国時代～江戸時代",
+    "birth": "1546年",
+    "death": "1614年",
+    "domain": "出羽（山形県）",
+    "emoji": "🏔️",
+    "position": "出羽の大名",
+    "clan": "最上氏",
+    "motto": "虎将",
+    "famous": [
+      "関ヶ原の戦い",
+      "出羽統一",
+      "長谷堂城の戦い"
+    ],
+    "achievements": [
+      "山形藩57万石",
+      "東北の雄"
+    ],
+    "personality": "勇猛な武将。政宗と対立。",
+    "deathCause": "病死",
+    "mnemonic": "🏔️ 義光は出羽を統一。東北の有力大名。",
+    "examTips": "関ヶ原で東軍、最上川の名の由来。",
+    "examFrequency": "low",
+    "era": "江戸時代初期"
+  },
+  {
+    "id": 32,
+    "name": "龍造寺隆信",
+    "nameKana": "りゅうぞうじたかのぶ",
+    "period": "戦国時代",
+    "birth": "1529年",
+    "death": "1584年",
+    "domain": "肥前（佐賀県）",
+    "emoji": "🐉",
+    "position": "肥前の大名",
+    "clan": "龍造寺氏",
+    "motto": "肥前の熊",
+    "famous": [
+      "沖田畷の戦いで戦死",
+      "北九州の覇権"
+    ],
+    "achievements": [
+      "龍造寺四天王",
+      "五州二島の太守"
+    ],
+    "personality": "勇猛で残忍。「肥前の熊」。",
+    "deathCause": "沖田畷の戦いで島津軍に敗死",
+    "mnemonic": "🐉 隆信は肥前の熊。島津に敗れる。",
+    "examTips": "沖田畷の戦い、北九州の覇者。",
+    "examFrequency": "low",
+    "era": "戦国時代"
+  },
+  {
+    "id": 33,
+    "name": "立花宗茂",
+    "nameKana": "たちばなむねしげ",
+    "period": "戦国時代～江戸時代",
+    "birth": "1567年",
+    "death": "1643年",
+    "domain": "筑後（福岡県）",
+    "emoji": "🌺",
+    "position": "立花家当主",
+    "clan": "立花氏",
+    "motto": "西国無双",
+    "famous": [
+      "関ヶ原の戦い（西軍）",
+      "朝鮮出兵で活躍",
+      "大名復帰"
+    ],
+    "achievements": [
+      "改易後に大名復帰",
+      "名将として評価"
+    ],
+    "personality": "勇猛で義理堅い。家康も認める名将。",
+    "deathCause": "老衰",
+    "mnemonic": "🌺 宗茂は西国無双。改易後も大名復帰。",
+    "examTips": "唯一改易から大名に復帰した武将。",
+    "examFrequency": "low",
+    "era": "江戸時代初期"
+  },
+  {
+    "id": 34,
+    "name": "蒲生氏郷",
+    "nameKana": "がもううじさと",
+    "period": "戦国時代",
+    "birth": "1556年",
+    "death": "1595年",
+    "domain": "会津（福島県）",
+    "emoji": "🦢",
+    "position": "信長・秀吉の家臣",
+    "clan": "蒲生氏",
+    "motto": "文武両道",
+    "famous": [
+      "会津92万石",
+      "茶道・キリスト教",
+      "小田原征伐"
+    ],
+    "achievements": [
+      "会津の発展",
+      "文化人としても活躍"
+    ],
+    "personality": "文武両道の名将。利休七哲の一人。",
+    "deathCause": "病死（毒殺説も）",
+    "mnemonic": "🦢 氏郷は文武両道。会津を治める。",
+    "examTips": "会津92万石、文化人としても有名。",
+    "examFrequency": "low",
+    "era": "安土桃山時代"
+  },
+  {
+    "id": 35,
+    "name": "細川忠興",
+    "nameKana": "ほそかわただおき",
+    "period": "戦国時代～江戸時代",
+    "birth": "1563年",
+    "death": "1646年",
+    "domain": "肥後（熊本県）",
+    "emoji": "🎭",
+    "position": "織田・秀吉・家康の家臣",
+    "clan": "細川氏",
+    "motto": "利休七哲",
+    "famous": [
+      "関ヶ原の戦い（東軍）",
+      "ガラシャ夫人の夫",
+      "茶道"
+    ],
+    "achievements": [
+      "熊本藩主",
+      "文化人"
+    ],
+    "personality": "武勇と教養を兼ね備える。激情家。",
+    "deathCause": "老衰",
+    "mnemonic": "🎭 忠興はガラシャの夫。茶道にも通じる。",
+    "examTips": "細川ガラシャとの関係、利休七哲。",
+    "examFrequency": "low",
+    "era": "江戸時代初期"
+  },
+  {
+    "id": 36,
+    "name": "佐竹義宣",
+    "nameKana": "さたけよしのぶ",
+    "period": "戦国時代～江戸時代",
+    "birth": "1570年",
+    "death": "1633年",
+    "domain": "常陸（茨城県）",
+    "emoji": "🦁",
+    "position": "常陸の大名",
+    "clan": "佐竹氏",
+    "motto": "鬼義宣",
+    "famous": [
+      "関ヶ原の戦い",
+      "秋田藩へ転封",
+      "常陸統一"
+    ],
+    "achievements": [
+      "常陸統一",
+      "秋田藩の基礎"
+    ],
+    "personality": "優れた統治者。関ヶ原では中立。",
+    "deathCause": "病死",
+    "mnemonic": "🦁 義宣は常陸を統一。関ヶ原後、秋田へ。",
+    "examTips": "関ヶ原で曖昧な態度、秋田転封。",
+    "examFrequency": "low",
+    "era": "江戸時代初期"
+  },
+  {
+    "id": 37,
+    "name": "真田昌幸",
+    "nameKana": "さなだまさゆき",
+    "period": "戦国時代",
+    "birth": "1547年",
+    "death": "1611年",
+    "domain": "信濃（長野県）",
+    "emoji": "🦊",
+    "position": "真田家当主",
+    "clan": "真田氏",
+    "motto": "表裏比興の者",
+    "famous": [
+      "第一次上田合戦",
+      "第二次上田合戦",
+      "関ヶ原の戦い"
+    ],
+    "achievements": [
+      "徳川軍を二度撃退",
+      "調略の名手"
+    ],
+    "personality": "知略に優れる。「表裏比興の者」と呼ばれる。",
+    "deathCause": "配流先で病死",
+    "mnemonic": "🦊 昌幸は知略の天才。徳川を二度破る。",
+    "examTips": "上田合戦で徳川軍を撃退、真田幸村の父。",
+    "examFrequency": "medium",
+    "era": "安土桃山時代"
+  },
+  {
+    "id": 38,
+    "name": "小早川隆景",
+    "nameKana": "こばやかわたかかげ",
+    "period": "戦国時代",
+    "birth": "1533年",
+    "death": "1597年",
+    "domain": "筑前（福岡県）",
+    "emoji": "⚓",
+    "position": "毛利両川の一人",
+    "clan": "小早川氏",
+    "motto": "海の武将",
+    "famous": [
+      "毛利元就の三男",
+      "豊臣政権の五大老",
+      "朝鮮出兵"
+    ],
+    "achievements": [
+      "毛利家を支える",
+      "水軍の統率"
+    ],
+    "personality": "知勇兼備。毛利家の知恵袋。",
+    "deathCause": "病死",
+    "mnemonic": "⚓ 隆景は毛利両川。海の武将。",
+    "examTips": "毛利元就の三男、毛利両川の一人。",
+    "examFrequency": "low",
+    "era": "安土桃山時代"
+  },
+  {
+    "id": 39,
+    "name": "吉川元春",
+    "nameKana": "きっかわもとはる",
+    "period": "戦国時代",
+    "birth": "1530年",
+    "death": "1586年",
+    "domain": "安芸（広島県）",
+    "emoji": "⚔️",
+    "position": "毛利両川の一人",
+    "clan": "吉川氏",
+    "motto": "猛将",
+    "famous": [
+      "毛利元就の次男",
+      "厳島の戦い",
+      "中国地方統一"
+    ],
+    "achievements": [
+      "毛利家の武断派",
+      "数々の戦で活躍"
+    ],
+    "personality": "勇猛果敢。毛利家の武の象徴。",
+    "deathCause": "病死",
+    "mnemonic": "⚔️ 元春は毛利両川。武勇に優れる。",
+    "examTips": "毛利元就の次男、小早川隆景と毛利両川。",
+    "examFrequency": "low",
+    "era": "戦国時代"
+  },
+  {
+    "id": 40,
+    "name": "宇喜多秀家",
+    "nameKana": "うきたひでいえ",
+    "period": "安土桃山時代",
+    "birth": "1572年",
+    "death": "1655年",
+    "domain": "備前（岡山県）",
+    "emoji": "🌊",
+    "position": "豊臣五大老",
+    "clan": "宇喜多氏",
+    "motto": "備前宰相",
+    "famous": [
+      "関ヶ原の戦い（西軍副大将）",
+      "豊臣五大老",
+      "八丈島流罪"
+    ],
+    "achievements": [
+      "備前57万石",
+      "秀吉の寵愛"
+    ],
+    "personality": "秀吉の養子同然。西軍の中心人物。",
+    "deathCause": "八丈島で老衰",
+    "mnemonic": "🌊 秀家は豊臣五大老。関ヶ原後、流罪。",
+    "examTips": "関ヶ原の西軍副大将、八丈島流罪で83歳まで生きる。",
+    "examFrequency": "medium",
+    "era": "安土桃山時代"
+  },
+  {
+    "id": 41,
+    "name": "小西行長",
+    "nameKana": "こにしゆきなが",
+    "period": "安土桃山時代",
+    "birth": "1558年",
+    "death": "1600年",
+    "domain": "肥後（熊本県）",
+    "emoji": "✝️",
+    "position": "豊臣家臣",
+    "clan": "小西氏",
+    "motto": "キリシタン大名",
+    "famous": [
+      "朝鮮出兵",
+      "関ヶ原の戦い（西軍）",
+      "キリシタン"
+    ],
+    "achievements": [
+      "肥後南半国",
+      "水軍を率いる"
+    ],
+    "personality": "商人出身のキリシタン大名。",
+    "deathCause": "関ヶ原の戦い後、処刑",
+    "mnemonic": "✝️ 行長はキリシタン大名。関ヶ原で敗北し処刑。",
+    "examTips": "キリシタン大名、朝鮮出兵、関ヶ原の西軍。",
+    "examFrequency": "low",
+    "era": "安土桃山時代"
+  },
+  {
+    "id": 42,
+    "name": "大谷吉継",
+    "nameKana": "おおたによしつぐ",
+    "period": "安土桃山時代",
+    "birth": "1565年",
+    "death": "1600年",
+    "domain": "越前（福井県）",
+    "emoji": "🎭",
+    "position": "豊臣家臣",
+    "clan": "大谷氏",
+    "motto": "義の武将",
+    "famous": [
+      "関ヶ原の戦い（西軍）",
+      "石田三成との友情",
+      "病を隠して戦う"
+    ],
+    "achievements": [
+      "越前敦賀5万石",
+      "三成を支える"
+    ],
+    "personality": "義理堅く智将。病を患いながらも戦う。",
+    "deathCause": "関ヶ原の戦いで自害",
+    "mnemonic": "🎭 吉継は義の武将。三成のため関ヶ原で戦う。",
+    "examTips": "石田三成との友情、関ヶ原で奮戦。",
+    "examFrequency": "medium",
+    "era": "安土桃山時代"
+  },
+  {
+    "id": 43,
+    "name": "藤堂高虎",
+    "nameKana": "とうどうたかとら",
+    "period": "戦国時代～江戸時代",
+    "birth": "1556年",
+    "death": "1630年",
+    "domain": "伊予（愛媛県）",
+    "emoji": "🏗️",
+    "position": "築城の名手",
+    "clan": "藤堂氏",
+    "motto": "築城の名人",
+    "famous": [
+      "関ヶ原の戦い（東軍）",
+      "江戸城の改修",
+      "7度主君を変える"
+    ],
+    "achievements": [
+      "津藩32万石",
+      "多くの城を築く"
+    ],
+    "personality": "実利的。築城技術に優れる。",
+    "deathCause": "病死",
+    "mnemonic": "🏗️ 高虎は築城の名手。7度主君を変えた。",
+    "examTips": "築城の名人、江戸城の改修に関わる。",
+    "examFrequency": "low",
+    "era": "江戸時代初期"
+  },
+  {
+    "id": 44,
+    "name": "竹中半兵衛",
+    "nameKana": "たけなかはんべえ",
+    "period": "戦国時代",
+    "birth": "1544年",
+    "death": "1579年",
+    "domain": "美濃（岐阜県）",
+    "emoji": "🧠",
+    "position": "秀吉の軍師",
+    "clan": "竹中氏",
+    "motto": "今孔明",
+    "famous": [
+      "秀吉の軍師",
+      "稲葉山城奪取",
+      "黒田官兵衛と二兵衛"
+    ],
+    "achievements": [
+      "秀吉を支える",
+      "知略の天才"
+    ],
+    "personality": "病弱だが天才的な軍師。",
+    "deathCause": "病死（若くして）",
+    "mnemonic": "🧠 半兵衛は秀吉の軍師。若くして病死。",
+    "examTips": "秀吉の両兵衛の一人、今孔明と称される。",
+    "examFrequency": "medium",
+    "era": "戦国時代"
+  },
+  {
+    "id": 45,
+    "name": "片倉景綱",
+    "nameKana": "かたくらかげつな",
+    "period": "戦国時代～江戸時代",
+    "birth": "1557年",
+    "death": "1615年",
+    "domain": "陸奥（宮城県）",
+    "emoji": "🦅",
+    "position": "伊達家臣",
+    "clan": "片倉氏",
+    "motto": "伊達の軍師",
+    "famous": [
+      "政宗の右腕",
+      "片倉小十郎",
+      "大坂の陣"
+    ],
+    "achievements": [
+      "政宗を補佐",
+      "仙台藩の基礎"
+    ],
+    "personality": "忠義に厚い名参謀。",
+    "deathCause": "大坂夏の陣後、病死",
+    "mnemonic": "🦅 景綱（小十郎）は政宗の右腕。伊達家を支える。",
+    "examTips": "伊達政宗の重臣、片倉小十郎として有名。",
+    "examFrequency": "low",
+    "era": "江戸時代初期"
+  },
+  {
+    "id": 46,
+    "name": "朝倉義景",
+    "nameKana": "あさくらよしかげ",
+    "period": "戦国時代",
+    "birth": "1533年",
+    "death": "1573年",
+    "domain": "越前（福井県）",
+    "emoji": "🌸",
+    "position": "越前の大名",
+    "clan": "朝倉氏",
+    "motto": "越前の覇者",
+    "famous": [
+      "姉川の戦い",
+      "信長と対立",
+      "朝倉氏滅亡"
+    ],
+    "achievements": [
+      "一乗谷の繁栄",
+      "越前の統治"
+    ],
+    "personality": "文化を愛するが優柔不断。",
+    "deathCause": "一乗谷落城後、自害",
+    "mnemonic": "🌸 義景は信長に敗れ朝倉氏滅亡。一乗谷。",
+    "examTips": "姉川の戦い、一乗谷、朝倉氏滅亡。",
+    "examFrequency": "medium",
+    "era": "戦国時代"
+  },
+  {
+    "id": 47,
+    "name": "斎藤道三",
+    "nameKana": "さいとうどうさん",
+    "period": "戦国時代",
+    "birth": "1494年",
+    "death": "1556年",
+    "domain": "美濃（岐阜県）",
+    "emoji": "🐍",
+    "position": "美濃の大名",
+    "clan": "斎藤氏",
+    "motto": "美濃の蝮",
+    "famous": [
+      "下剋上で大名に",
+      "長良川の戦い",
+      "信長の舅"
+    ],
+    "achievements": [
+      "美濃国盗り",
+      "下剋上の典型"
+    ],
+    "personality": "狡猾で野心的。「美濃の蝮」。",
+    "deathCause": "息子義龍に討たれる",
+    "mnemonic": "🐍 道三は美濃の蝮。下剋上で大名に。息子に討たれる。",
+    "examTips": "下剋上の典型、美濃の蝮、信長の舅。",
+    "examFrequency": "medium",
+    "era": "戦国時代"
+  },
+  {
+    "id": 48,
+    "name": "北条氏政",
+    "nameKana": "ほうじょううじまさ",
+    "period": "戦国時代",
+    "birth": "1538年",
+    "death": "1590年",
+    "domain": "小田原（神奈川県）",
+    "emoji": "🏯",
+    "position": "後北条氏当主",
+    "clan": "北条氏",
+    "motto": "関東の覇者",
+    "famous": [
+      "小田原征伐",
+      "秀吉に降伏",
+      "北条氏滅亡"
+    ],
+    "achievements": [
+      "関東の支配",
+      "小田原城の整備"
+    ],
+    "personality": "保守的。秀吉に抵抗して滅亡。",
+    "deathCause": "小田原城開城後、切腹",
+    "mnemonic": "🏯 氏政は小田原征伐で滅亡。秀吉の天下統一完成。",
+    "examTips": "小田原征伐、後北条氏滅亡、秀吉の天下統一。",
+    "examFrequency": "high",
+    "era": "安土桃山時代"
+  },
+  {
+    "id": 49,
+    "name": "山中鹿介",
+    "nameKana": "やまなかしかのすけ",
+    "period": "戦国時代",
+    "birth": "1545年",
+    "death": "1578年",
+    "domain": "出雲（島根県）",
+    "emoji": "🦌",
+    "position": "尼子家臣",
+    "clan": "山中氏",
+    "motto": "七難八苦",
+    "famous": [
+      "尼子氏再興運動",
+      "忠義の武将",
+      "願わくば"
+    ],
+    "achievements": [
+      "主家再興に尽力",
+      "忠臣の代表"
+    ],
+    "personality": "忠義一筋。「願わくば我に七難八苦を与えたまえ」。",
+    "deathCause": "毛利方に暗殺される",
+    "mnemonic": "🦌 鹿介は忠義の武将。七難八苦。尼子再興に尽力。",
+    "examTips": "尼子氏再興、忠義の武将、「願わくば」の言葉。",
+    "examFrequency": "low",
+    "era": "戦国時代"
+  },
+  {
+    "id": 50,
+    "name": "高山右近",
+    "nameKana": "たかやまうこん",
+    "period": "戦国時代～江戸時代",
+    "birth": "1552年",
+    "death": "1615年",
+    "domain": "摂津（大阪府）",
+    "emoji": "✝️",
+    "position": "キリシタン大名",
+    "clan": "高山氏",
+    "motto": "信仰に生きる",
+    "famous": [
+      "キリシタン大名",
+      "国外追放",
+      "マニラで客死"
+    ],
+    "achievements": [
+      "キリスト教の保護",
+      "高槻城主"
+    ],
+    "personality": "信仰に殉じた武将。領地より信仰を選ぶ。",
+    "deathCause": "マニラで病死（国外追放後）",
+    "mnemonic": "✝️ 右近はキリシタン大名。信仰のため追放される。",
+    "examTips": "キリシタン大名、国外追放、信仰に殉じた。",
+    "examFrequency": "low",
+    "era": "江戸時代初期"
+  }
+]

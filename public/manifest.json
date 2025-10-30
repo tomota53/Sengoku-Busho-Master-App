@@ -1,0 +1,16 @@
+{
+  "name": "戦国武将マスター",
+  "short_name": "戦国武将マスター",
+  "description": "中学受験生向け戦国時代学習アプリ",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#10b981",
+  "icons": [
+    {
+      "src": "/vite.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

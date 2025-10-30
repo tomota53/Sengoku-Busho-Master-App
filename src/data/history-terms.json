@@ -1,0 +1,452 @@
+[
+  {
+    "id": 1,
+    "term": "戦国時代",
+    "kana": "せんごくじだい",
+    "definition": "1467年の応仁の乱から1590年の豊臣秀吉による天下統一まで約120年間。各地の大名が争った時代。",
+    "category": "時代",
+    "relatedTerms": ["応仁の乱", "下剋上", "天下統一"],
+    "examFrequency": "high"
+  },
+  {
+    "id": 2,
+    "term": "安土桃山時代",
+    "kana": "あづちももやまじだい",
+    "definition": "1573年から1603年。織田信長の安土城と豊臣秀吉の伏見城（桃山）に由来。",
+    "category": "時代",
+    "relatedTerms": ["織田信長", "豊臣秀吉", "安土城"],
+    "examFrequency": "high"
+  },
+  {
+    "id": 3,
+    "term": "江戸時代初期",
+    "kana": "えどじだいしょき",
+    "definition": "1603年の江戸幕府開府から約50年間。徳川家康・秀忠・家光の時代。",
+    "category": "時代",
+    "relatedTerms": ["徳川家康", "江戸幕府", "武家諸法度"],
+    "examFrequency": "high"
+  },
+  {
+    "id": 4,
+    "term": "応仁の乱",
+    "kana": "おうにんのらん",
+    "definition": "1467年から1477年まで続いた大乱。京都が戦場となり、戦国時代の始まり。",
+    "category": "時代",
+    "relatedTerms": ["戦国時代", "室町幕府", "下剋上"],
+    "examFrequency": "medium"
+  },
+  {
+    "id": 5,
+    "term": "室町時代末期",
+    "kana": "むろまちじだいまっき",
+    "definition": "応仁の乱後の混乱期。室町幕府の権威が失墜し、戦国時代へ。",
+    "category": "時代",
+    "relatedTerms": ["応仁の乱", "戦国時代", "足利義昭"],
+    "examFrequency": "medium"
+  },
+  {
+    "id": 6,
+    "term": "桶狭間の戦い",
+    "kana": "おけはざまのたたかい",
+    "definition": "1560年、織田信長が今川義元を破った戦い。信長の名を天下に知らしめた。",
+    "category": "合戦",
+    "relatedTerms": ["織田信長", "今川義元", "奇襲"],
+    "examFrequency": "high"
+  },
+  {
+    "id": 7,
+    "term": "長篠の戦い",
+    "kana": "ながしののたたかい",
+    "definition": "1575年、織田信長・徳川家康連合軍が武田勝頼を破った戦い。鉄砲の有効活用。",
+    "category": "合戦",
+    "relatedTerms": ["織田信長", "徳川家康", "武田勝頼", "鉄砲"],
+    "examFrequency": "high"
+  },
+  {
+    "id": 8,
+    "term": "本能寺の変",
+    "kana": "ほんのうじのへん",
+    "definition": "1582年、明智光秀が京都の本能寺で織田信長を襲撃した事件。信長は自害。",
+    "category": "事件",
+    "relatedTerms": ["織田信長", "明智光秀", "山崎の戦い"],
+    "examFrequency": "high"
+  },
+  {
+    "id": 9,
+    "term": "山崎の戦い",
+    "kana": "やまざきのたたかい",
+    "definition": "1582年、本能寺の変の直後、豊臣秀吉が明智光秀を破った戦い。",
+    "category": "合戦",
+    "relatedTerms": ["豊臣秀吉", "明智光秀", "本能寺の変"],
+    "examFrequency": "high"
+  },
+  {
+    "id": 10,
+    "term": "賤ヶ岳の戦い",
+    "kana": "しずがたけのたたかい",
+    "definition": "1583年、豊臣秀吉が柴田勝家を破った戦い。秀吉の覇権確立。",
+    "category": "合戦",
+    "relatedTerms": ["豊臣秀吉", "柴田勝家", "織田家"],
+    "examFrequency": "medium"
+  },
+  {
+    "id": 11,
+    "term": "小田原征伐",
+    "kana": "おだわらせいばつ",
+    "definition": "1590年、豊臣秀吉が北条氏を滅ぼした戦い。天下統一の完成。",
+    "category": "合戦",
+    "relatedTerms": ["豊臣秀吉", "北条氏", "天下統一"],
+    "examFrequency": "high"
+  },
+  {
+    "id": 12,
+    "term": "関ヶ原の戦い",
+    "kana": "せきがはらのたたかい",
+    "definition": "1600年、徳川家康率いる東軍と石田三成率いる西軍が激突。東軍の勝利で家康の天下となる。",
+    "category": "合戦",
+    "relatedTerms": ["徳川家康", "石田三成", "天下分け目"],
+    "examFrequency": "high"
+  },
+  {
+    "id": 13,
+    "term": "大坂の陣",
+    "kana": "おおさかのじん",
+    "definition": "1614-1615年、徳川家康が豊臣家を滅ぼした戦い。夏の陣・冬の陣。",
+    "category": "合戦",
+    "relatedTerms": ["徳川家康", "豊臣秀頼", "真田幸村"],
+    "examFrequency": "high"
+  },
+  {
+    "id": 14,
+    "term": "川中島の戦い",
+    "kana": "かわなかじまのたたかい",
+    "definition": "武田信玄と上杉謙信が5度にわたって戦った合戦。1553-1564年。",
+    "category": "合戦",
+    "relatedTerms": ["武田信玄", "上杉謙信", "信越"],
+    "examFrequency": "high"
+  },
+  {
+    "id": 15,
+    "term": "姉川の戦い",
+    "kana": "あねがわのたたかい",
+    "definition": "1570年、織田信長・徳川家康連合軍が浅井長政・朝倉義景連合軍を破った戦い。",
+    "category": "合戦",
+    "relatedTerms": ["織田信長", "浅井長政", "朝倉義景"],
+    "examFrequency": "medium"
+  },
+  {
+    "id": 16,
+    "term": "太閤検地",
+    "kana": "たいこうけんち",
+    "definition": "豊臣秀吉が行った全国的な土地調査。石高制を導入し、農民の年貢負担を明確化。",
+    "category": "政策",
+    "relatedTerms": ["豊臣秀吉", "石高制", "刀狩"],
+    "examFrequency": "high"
+  },
+  {
+    "id": 17,
+    "term": "刀狩",
+    "kana": "かたながり",
+    "definition": "1588年、豊臣秀吉が農民から武器を没収した政策。兵農分離の一環。",
+    "category": "政策",
+    "relatedTerms": ["豊臣秀吉", "兵農分離", "太閤検地"],
+    "examFrequency": "high"
+  },
+  {
+    "id": 18,
+    "term": "楽市楽座",
+    "kana": "らくいちらくざ",
+    "definition": "織田信長が行った経済政策。座を廃止し、自由な商業活動を促進。",
+    "category": "政策",
+    "relatedTerms": ["織田信長", "安土城", "商業"],
+    "examFrequency": "high"
+  },
+  {
+    "id": 19,
+    "term": "武家諸法度",
+    "kana": "ぶけしょはっと",
+    "definition": "江戸幕府が大名を統制するために定めた法令。1615年制定。",
+    "category": "政策",
+    "relatedTerms": ["徳川家康", "江戸幕府", "大名統制"],
+    "examFrequency": "high"
+  },
+  {
+    "id": 20,
+    "term": "朝鮮出兵",
+    "kana": "ちょうせんしゅっぺい",
+    "definition": "1592年と1597年の2度、豊臣秀吉が朝鮮に出兵。文禄・慶長の役。",
+    "category": "政策",
+    "relatedTerms": ["豊臣秀吉", "文禄の役", "慶長の役"],
+    "examFrequency": "high"
+  },
+  {
+    "id": 21,
+    "term": "参勤交代",
+    "kana": "さんきんこうたい",
+    "definition": "大名を1年おきに江戸と領地を往復させた制度。1635年制度化。",
+    "category": "政策",
+    "relatedTerms": ["江戸幕府", "大名統制", "徳川家光"],
+    "examFrequency": "high"
+  },
+  {
+    "id": 22,
+    "term": "鎖国",
+    "kana": "さこく",
+    "definition": "江戸幕府が外国との交易を制限した政策。長崎のみ開港。",
+    "category": "政策",
+    "relatedTerms": ["江戸幕府", "長崎", "キリスト教禁止"],
+    "examFrequency": "high"
+  },
+  {
+    "id": 23,
+    "term": "キリスト教禁止",
+    "kana": "きりすときょうきんし",
+    "definition": "江戸幕府がキリスト教を禁止し、宣教師を追放した政策。",
+    "category": "政策",
+    "relatedTerms": ["江戸幕府", "鎖国", "島原の乱"],
+    "examFrequency": "medium"
+  },
+  {
+    "id": 24,
+    "term": "一向一揆",
+    "kana": "いっこういっき",
+    "definition": "浄土真宗の信徒による武装蜂起。加賀の一向一揆が有名。",
+    "category": "事件",
+    "relatedTerms": ["浄土真宗", "加賀", "本願寺"],
+    "examFrequency": "medium"
+  },
+  {
+    "id": 25,
+    "term": "中国大返し",
+    "kana": "ちゅうごくおおがえし",
+    "definition": "本能寺の変後、豊臣秀吉が中国地方から京都へ急行した行軍。",
+    "category": "事件",
+    "relatedTerms": ["豊臣秀吉", "本能寺の変", "山崎の戦い"],
+    "examFrequency": "medium"
+  },
+  {
+    "id": 26,
+    "term": "石山合戦",
+    "kana": "いしやまかっせん",
+    "definition": "1570-1580年、織田信長が石山本願寺と戦った長期戦。",
+    "category": "事件",
+    "relatedTerms": ["織田信長", "本願寺", "一向一揆"],
+    "examFrequency": "medium"
+  },
+  {
+    "id": 27,
+    "term": "島原の乱",
+    "kana": "しまばらのらん",
+    "definition": "1637-1638年、キリシタンと農民が起こした一揆。天草四郎が指導。",
+    "category": "事件",
+    "relatedTerms": ["天草四郎", "キリスト教", "江戸幕府"],
+    "examFrequency": "high"
+  },
+  {
+    "id": 28,
+    "term": "下剋上",
+    "kana": "げこくじょう",
+    "definition": "身分の低い者が上の者を倒す風潮。戦国時代の特徴。",
+    "category": "概念",
+    "relatedTerms": ["戦国時代", "実力主義", "大名"],
+    "examFrequency": "high"
+  },
+  {
+    "id": 29,
+    "term": "天下統一",
+    "kana": "てんかとういつ",
+    "definition": "全国を統一支配すること。織田信長が目指し、豊臣秀吉が達成。",
+    "category": "概念",
+    "relatedTerms": ["織田信長", "豊臣秀吉", "戦国時代"],
+    "examFrequency": "high"
+  },
+  {
+    "id": 30,
+    "term": "天下布武",
+    "kana": "てんかふぶ",
+    "definition": "織田信長が掲げた政治理念。武力で天下を統一する意味。",
+    "category": "概念",
+    "relatedTerms": ["織田信長", "天下統一", "安土城"],
+    "examFrequency": "medium"
+  },
+  {
+    "id": 31,
+    "term": "南蛮貿易",
+    "kana": "なんばんぼうえき",
+    "definition": "16世紀、ポルトガル・スペインとの貿易。鉄砲・キリスト教伝来。",
+    "category": "文化",
+    "relatedTerms": ["鉄砲伝来", "キリスト教", "長崎"],
+    "examFrequency": "high"
+  },
+  {
+    "id": 32,
+    "term": "鉄砲伝来",
+    "kana": "てっぽうでんらい",
+    "definition": "1543年、種子島にポルトガル人が鉄砲を伝えた。戦術が大きく変化。",
+    "category": "文化",
+    "relatedTerms": ["種子島", "南蛮貿易", "長篠の戦い"],
+    "examFrequency": "high"
+  },
+  {
+    "id": 33,
+    "term": "キリスト教伝来",
+    "kana": "きりすときょうでんらい",
+    "definition": "1549年、フランシスコ・ザビエルが日本にキリスト教を伝えた。",
+    "category": "文化",
+    "relatedTerms": ["ザビエル", "南蛮貿易", "宣教師"],
+    "examFrequency": "high"
+  },
+  {
+    "id": 34,
+    "term": "茶道",
+    "kana": "さどう",
+    "definition": "千利休が大成した日本の伝統文化。わび・さびの精神。",
+    "category": "文化",
+    "relatedTerms": ["千利休", "豊臣秀吉", "茶室"],
+    "examFrequency": "medium"
+  },
+  {
+    "id": 35,
+    "term": "安土城",
+    "kana": "あづちじょう",
+    "definition": "織田信長が築いた壮大な城。天守閣を持つ最初の近世城郭。",
+    "category": "文化",
+    "relatedTerms": ["織田信長", "安土桃山時代", "天守閣"],
+    "examFrequency": "high"
+  },
+  {
+    "id": 36,
+    "term": "大坂城",
+    "kana": "おおさかじょう",
+    "definition": "豊臣秀吉が築いた巨大な城。政権の中心となった。",
+    "category": "文化",
+    "relatedTerms": ["豊臣秀吉", "安土桃山時代", "大坂の陣"],
+    "examFrequency": "high"
+  },
+  {
+    "id": 37,
+    "term": "江戸城",
+    "kana": "えどじょう",
+    "definition": "徳川家康が整備した城。江戸幕府の政庁。現在の皇居。",
+    "category": "文化",
+    "relatedTerms": ["徳川家康", "江戸幕府", "天守閣"],
+    "examFrequency": "high"
+  },
+  {
+    "id": 38,
+    "term": "桃山文化",
+    "kana": "ももやまぶんか",
+    "definition": "安土桃山時代の豪華絢爛な文化。城郭建築や茶道が発展。",
+    "category": "文化",
+    "relatedTerms": ["安土桃山時代", "茶道", "城郭"],
+    "examFrequency": "medium"
+  },
+  {
+    "id": 39,
+    "term": "石高制",
+    "kana": "こくだかせい",
+    "definition": "土地の生産力を米の量（石高）で表す制度。太閤検地で導入。",
+    "category": "制度",
+    "relatedTerms": ["太閤検地", "豊臣秀吉", "年貢"],
+    "examFrequency": "high"
+  },
+  {
+    "id": 40,
+    "term": "兵農分離",
+    "kana": "へいのうぶんり",
+    "definition": "武士と農民を分離する政策。豊臣秀吉が刀狩などで進めた。",
+    "category": "制度",
+    "relatedTerms": ["豊臣秀吉", "刀狩", "身分制度"],
+    "examFrequency": "high"
+  },
+  {
+    "id": 41,
+    "term": "幕藩体制",
+    "kana": "ばくはんたいせい",
+    "definition": "江戸幕府と藩による支配体制。将軍と大名が領地を支配。",
+    "category": "制度",
+    "relatedTerms": ["江戸幕府", "大名", "参勤交代"],
+    "examFrequency": "high"
+  },
+  {
+    "id": 42,
+    "term": "士農工商",
+    "kana": "しのうこうしょう",
+    "definition": "江戸時代の身分制度。武士・農民・職人・商人の順。",
+    "category": "制度",
+    "relatedTerms": ["江戸幕府", "身分制度", "兵農分離"],
+    "examFrequency": "high"
+  },
+  {
+    "id": 43,
+    "term": "大名",
+    "kana": "だいみょう",
+    "definition": "1万石以上の領地を持つ武士。親藩・譜代・外様に分類。",
+    "category": "制度",
+    "relatedTerms": ["幕藩体制", "石高制", "参勤交代"],
+    "examFrequency": "high"
+  },
+  {
+    "id": 44,
+    "term": "親藩",
+    "kana": "しんぱん",
+    "definition": "徳川家の一門の大名。御三家（尾張・紀伊・水戸）など。",
+    "category": "制度",
+    "relatedTerms": ["江戸幕府", "大名", "御三家"],
+    "examFrequency": "medium"
+  },
+  {
+    "id": 45,
+    "term": "譜代大名",
+    "kana": "ふだいだいみょう",
+    "definition": "関ヶ原の戦い以前から徳川家に仕えた大名。幕府の要職に就く。",
+    "category": "制度",
+    "relatedTerms": ["江戸幕府", "大名", "関ヶ原の戦い"],
+    "examFrequency": "medium"
+  },
+  {
+    "id": 46,
+    "term": "外様大名",
+    "kana": "とざまだいみょう",
+    "definition": "関ヶ原の戦い後に徳川家に従った大名。幕府から警戒された。",
+    "category": "制度",
+    "relatedTerms": ["江戸幕府", "大名", "関ヶ原の戦い"],
+    "examFrequency": "medium"
+  },
+  {
+    "id": 47,
+    "term": "関白",
+    "kana": "かんぱく",
+    "definition": "天皇を補佐する最高職。豊臣秀吉が就任。",
+    "category": "制度",
+    "relatedTerms": ["豊臣秀吉", "天皇", "朝廷"],
+    "examFrequency": "medium"
+  },
+  {
+    "id": 48,
+    "term": "征夷大将軍",
+    "kana": "せいいたいしょうぐん",
+    "definition": "武家の最高位。徳川家康が就任し江戸幕府を開く。",
+    "category": "制度",
+    "relatedTerms": ["徳川家康", "江戸幕府", "武家"],
+    "examFrequency": "high"
+  },
+  {
+    "id": 49,
+    "term": "文禄の役",
+    "kana": "ぶんろくのえき",
+    "definition": "1592-1593年、豊臣秀吉の第1次朝鮮出兵。",
+    "category": "合戦",
+    "relatedTerms": ["豊臣秀吉", "朝鮮出兵", "慶長の役"],
+    "examFrequency": "medium"
+  },
+  {
+    "id": 50,
+    "term": "慶長の役",
+    "kana": "けいちょうのえき",
+    "definition": "1597-1598年、豊臣秀吉の第2次朝鮮出兵。秀吉の死で撤退。",
+    "category": "合戦",
+    "relatedTerms": ["豊臣秀吉", "朝鮮出兵", "文禄の役"],
+    "examFrequency": "medium"
+  }
+]
