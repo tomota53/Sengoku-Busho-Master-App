@@ -124,7 +124,7 @@ sengoku-busho-master/
 ## 🔗 関連プロジェクト（マスターシリーズ）
 
 - [都道府県マスター](https://prefecture-master.vercel.app/) - 日本の47都道府県学習アプリ
-- [世界の国々マスター](https://world-flags-master.vercel.app/) - 世界の国々と国旗学習アプリ
+- [世界の国々マスター](https://world-flags-app.vercel.app) - 世界の国々と国旗学習アプリ
 
 ## 🌐 デプロイ
 
