@@ -12,7 +12,7 @@ const AppLinks = ({ currentApp = 'countries' }) => {
     {
       id: 'countries',
       name: '世界の国々マスター',
-      url: 'https://world-flags-master.vercel.app/',
+      url: 'https://world-flags-app.vercel.app/',
       emoji: '🌍',
       description: '世界の国々と国旗を学習'
     },
