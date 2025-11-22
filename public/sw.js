@@ -1,5 +1,5 @@
 // Service Worker
-const CACHE_NAME = 'prime-ministers-v1';
+const CACHE_NAME = 'sengoku-busho-v2';
 const urlsToCache = [
   '/',
   '/index.html',
@@ -37,27 +37,55 @@ self.addEventListener('activate', (event) => {
 
 // フェッチ時
 self.addEventListener('fetch', (event) => {
+  const request = event.request;
+
+  // ナビゲーションリクエスト（ページ遷移）はネットワーク優先
+  if (request.mode === 'navigate') {
+    event.respondWith(
+      fetch(request)
+        .then((response) => {
+          // 成功したらキャッシュを更新
+          const responseToCache = response.clone();
+          caches.open(CACHE_NAME)
+            .then((cache) => {
+              cache.put(request, responseToCache);
+            });
+          return response;
+        })
+        .catch(() => {
+          // オフライン時はキャッシュから返す
+          return caches.match(request)
+            .then((cachedResponse) => {
+              if (cachedResponse) {
+                return cachedResponse;
+              }
+              return new Response('オフラインです。インターネット接続を確認してください。', {
+                headers: { 'Content-Type': 'text/html; charset=utf-8' }
+              });
+            });
+        })
+    );
+    return;
+  }
+
+  // その他のリクエストはキャッシュ優先
   event.respondWith(
-    caches.match(event.request)
+    caches.match(request)
       .then((response) => {
-        // キャッシュがあればそれを返す
         if (response) {
           return response;
         }
 
-        // キャッシュになければネットワークからフェッチ
-        return fetch(event.request).then(
+        return fetch(request).then(
           (response) => {
-            // レスポンスが有効でない場合はそのまま返す
             if (!response || response.status !== 200 || response.type !== 'basic') {
               return response;
             }
 
-            // レスポンスをキャッシュに保存
             const responseToCache = response.clone();
             caches.open(CACHE_NAME)
               .then((cache) => {
-                cache.put(event.request, responseToCache);
+                cache.put(request, responseToCache);
               });
 
             return response;
@@ -65,7 +93,6 @@ self.addEventListener('fetch', (event) => {
         );
       })
       .catch(() => {
-        // オフライン時のフォールバック
         return new Response('オフラインです。インターネット接続を確認してください。', {
           headers: { 'Content-Type': 'text/plain; charset=utf-8' }
         });
